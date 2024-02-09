@@ -20,4 +20,7 @@
   * We can access the `ViewModelStore` through `ViewModelStoreOwner`.
   * The store owner is typically the UI-controller itself `fragment/activity`.
 
+#### `Using ViewModel store example`
+* [Demo](https://github.com/devrath/ViewModelAlchemy/wiki/Code-:-Demo-of-using-ViewModel-Store)
 
+_**We don't need to explicitly create a `view-model-store` or implement `view-model-store-owner`, Instead if we call the `view-model-provider` and basically the android framework creates it for us.**_
