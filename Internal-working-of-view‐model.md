@@ -28,3 +28,7 @@ _**We don't need to explicitly create a `view-model-store` or implement `view-mo
 # `ViewModelOwner`
 * Actually, `ViewModelOwner` represents the interface that provides access to `ViewModelStore`.
 * Typically it is represented by `activity/fragment`.
+
+# `ViewModelStore + ViewModelStoreOwner in combination`
+* `ViewModelStore` is a container that stores `view models` and `ViewModelOwner` is an interface that provides access to the `ViewMpdelStore`
+* Together, They facilitate the creation, Retention, and access of view-models
